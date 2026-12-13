@@ -1,0 +1,11 @@
+
+streamlit
+pandas
+numpy
+pymupdf
+python-docx
+pillow
+pytesseract
+python-dateutil
+plotly
+openpyxl
